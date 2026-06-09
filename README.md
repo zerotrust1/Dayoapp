@@ -32,13 +32,6 @@ Zero external dependencies.
 - Xcode 15+
 - iOS 17+ simulator or device
 
-## Setup
-
-1. Clone the repo
-2. Open `Dayo.xcodeproj` in Xcode (or create a new Xcode project pointing to this folder)
-3. Select an iOS 17+ simulator
-4. Press **Cmd+R** to build and run
-
 ## License
 
 MIT
